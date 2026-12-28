@@ -6,7 +6,7 @@ Version: DaVinci Resolve 21 New Features Guide. Context: Color and keyframing.
 
 ## Overview
 
-Covers: Media; Color; Resolve FX; Immersive.
+Contents: Media; Color; Resolve FX; Immersive.
 
 ## Media
 

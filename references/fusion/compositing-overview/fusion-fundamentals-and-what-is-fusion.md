@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Compositing overview.
 
 ## Overview
 
-Covers: Fusion Fundamentals; Introduction to Compositing in Fusion.
+Contents: Fusion Fundamentals; Introduction to Compositing in Fusion.
 
 ## Fusion Fundamentals
 

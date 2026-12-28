@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Menu descriptions.
 
 ## Overview
 
-Covers: Menu Descriptions; DaVinci Resolve; File; Edit; Trim; Timeline; Clip; Mark; View; Playback; Fusion.
+Contents: Menu Descriptions; DaVinci Resolve; File; Edit; Trim; Timeline; Clip; Mark; View; Playback; Fusion.
 
 ## Menu Descriptions
 

@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Sticky note, Underlay.
 
 ## Overview
 
-Covers: Flow Nodes; Flow Organizational Nodes; Fuses.
+Contents: Flow Nodes; Flow Organizational Nodes; Fuses.
 
 ## Flow Nodes
 

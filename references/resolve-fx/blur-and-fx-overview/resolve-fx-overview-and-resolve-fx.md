@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Blur and FX overview.
 
 ## Overview
 
-Covers: Resolve FX Overview; Resolve FX; Resolve FX Blur.
+Contents: Resolve FX Overview; Resolve FX; Resolve FX Blur.
 
 ## Resolve FX Overview
 

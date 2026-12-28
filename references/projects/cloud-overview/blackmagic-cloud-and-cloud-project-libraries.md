@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Cloud overview.
 
 ## Overview
 
-Covers: Blackmagic Cloud; Blackmagic Cloud Project Server.
+Contents: Blackmagic Cloud; Blackmagic Cloud Project Server.
 
 ## Blackmagic Cloud
 

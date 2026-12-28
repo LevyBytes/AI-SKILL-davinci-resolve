@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Grading overview.
 
 ## Overview
 
-Covers: Color; Introduction to Color Grading.
+Contents: Color; Introduction to Color Grading.
 
 ## Color
 

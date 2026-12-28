@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Color page effects.
 
 ## Overview
 
-Covers: Color Page Effects; Using Open FX and Resolve FX.
+Contents: Color Page Effects; Using Open FX and Resolve FX.
 
 ## Color Page Effects
 

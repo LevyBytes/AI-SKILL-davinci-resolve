@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Workflow integration DC
 
 ## Overview
 
-Topics in this file: Advanced Workflows; Workflow Integrations; Creating DCTL LUTs; and the TCP Protocol for DaVinci Resolve Transport Control.
+Contents: Advanced Workflows; Workflow Integrations; Creating DCTL LUTs; and the TCP Protocol for DaVinci Resolve Transport Control.
 
 ## Advanced Workflows
 

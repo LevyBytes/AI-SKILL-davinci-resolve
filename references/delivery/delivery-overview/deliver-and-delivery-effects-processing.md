@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Delivery overview.
 
 ## Overview
 
-Covers: Deliver; Delivery Effects Processing; Using the Deliver Page.
+Contents: Deliver; Delivery Effects Processing; Using the Deliver Page.
 
 ## Deliver
 

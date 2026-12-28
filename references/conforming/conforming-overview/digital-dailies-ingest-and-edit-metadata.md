@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Conforming overview.
 
 ## Overview
 
-Covers: Creating Digital Dailies for Round Trip Workflows; Conforming XML Files.
+Contents: Creating Digital Dailies for Round Trip Workflows; Conforming XML Files.
 
 ## Creating Digital Dailies for Round Trip Workflows
 

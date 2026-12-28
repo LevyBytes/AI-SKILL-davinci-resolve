@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Audio overview.
 
 ## Overview
 
-Covers: Track Groups; Audio Effects.
+Contents: Track Groups; Audio Effects.
 
 ## Track Groups
 

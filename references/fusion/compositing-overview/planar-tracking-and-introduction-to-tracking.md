@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Compositing overview.
 
 ## Overview
 
-Covers: Planar Tracking; Using Open FX, Resolve FX, and Fuse Plugins.
+Contents: Planar Tracking; Using Open FX, Resolve FX, and Fuse Plugins.
 
 ## Planar Tracking
 

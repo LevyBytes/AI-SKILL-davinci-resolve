@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Menu descriptions.
 
 ## Overview
 
-Covers: Color; Fairlight; Workspace; Help.
+Contents: Color; Fairlight; Workspace; Help.
 
 ## Color
 

@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Cloud overview.
 
 ## Overview
 
-Topics in this chapter: Blackmagic Cloud Organizations; Live Sync.
+Contents: Blackmagic Cloud Organizations; Live Sync.
 
 ## Blackmagic Cloud Organizations
 

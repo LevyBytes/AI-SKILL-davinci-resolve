@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Effects overview.
 
 ## Overview
 
-Covers: Editing Effects and Transitions; Editing, Adding, and Copying Effects and Filters.
+Contents: Editing Effects and Transitions; Editing, Adding, and Copying Effects and Filters.
 
 ## Editing Effects and Transitions
 

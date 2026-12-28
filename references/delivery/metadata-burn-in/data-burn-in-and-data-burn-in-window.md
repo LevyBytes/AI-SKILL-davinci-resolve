@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Metadata burn in.
 
 ## Overview
 
-Covers: Data Burn-In; Frame.io and Dropbox Replay Integration.
+Contents: Data Burn-In; Frame.io and Dropbox Replay Integration.
 
 ## Data Burn-In
 

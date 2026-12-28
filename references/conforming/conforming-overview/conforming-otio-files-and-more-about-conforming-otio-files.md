@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Conforming overview.
 
 ## Overview
 
-Covers: Conforming OTIO Files; Conforming ADL Files.
+Contents: Conforming OTIO Files; Conforming ADL Files.
 
 ## Conforming OTIO Files
 
