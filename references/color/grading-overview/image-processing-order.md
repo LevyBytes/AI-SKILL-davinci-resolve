@@ -6,7 +6,7 @@ Version: DaVinci Resolve 20.3 Reference Manual. Context: Grading overview.
 
 ## Overview
 
-Covers: Image Processing Order of Operations; Serial, Parallel, and Layer Nodes.
+Contents: Image Processing Order of Operations; Serial, Parallel, and Layer Nodes.
 
 ## Image Processing Order of Operations
 
