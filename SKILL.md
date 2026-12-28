@@ -1,9 +1,9 @@
 ---
 name: davinci-resolve
 description: "Use when working in DaVinci Resolve: Media, Cut, Edit, Fusion, Color, Fairlight, Deliver, or the Resolve 21 Photo page; media/proxies, timelines, trimming, transitions, titles, grading, RCM/ACES/LUTs, nodes, Resolve FX, audio, rendering, project libraries, Blackmagic Cloud, collaboration, immersive workflows, DCTL or transport controls. Covers the Resolve 20.3 Reference Manual and the Resolve 21 New Features Guide. Not for other editing or audio applications."
-license: Apache-2.0
+license: MIT OR Apache-2.0
 metadata:
-  last-updated: "2026-10-22"
+  last-updated: "2026-12-28"
 ---
 
 # Context Router
